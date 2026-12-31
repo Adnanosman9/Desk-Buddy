@@ -18,7 +18,7 @@ This is a simple desk module that works between your charger module and the devi
 - Push the code then put the PCB inside the case cause I did not put any USB hole on the case cause wiring another external power source while running via the battery may pass over current, so I did not make any hole on the case.
 - Connect the charger wiere to the first port and a C to C wire on the 2nd port and your phone. 
 
-**Note: Don't connect ESP to your PC while the 1st port is connected to the power.**
+**Note: Don't connect ESP to any power source while the 1st port is connected to the PC.**
 
 ## The Board
 

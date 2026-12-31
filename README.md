@@ -4,18 +4,21 @@
 
 This is a simple desk module that works between your charger module and the device connection. 
 
+It has power telemetry using INA sensor and it has a display on it for cool animations too. 
+
 ## Summary of specs
 
 - Brain: It uses ESP32 as it's brain
 - Buck converter: I used APK2112k-3V3 as buck converter to step down charger voltage to 3V3
 - Power sensor: To calculate power, I used INA219AxD with a shunt resistor
-- Port: USB C port on both sides. 
+- Port: USB C port on both sides.
+- Switch: I used 4 MX mechanical switch for a cool look on the desk. 
 
 ## How to use it-
 
 - Manage all the parts including 3d printed parts and others in the from the BOM
 - Attach all the components as shown in the Assembly CAD file.
-- Push the code then put the PCB inside the case cause I did not put any USB hole on the case cause wiring another external power source while running via the battery may pass over current, so I did not make any hole on the case.
+- Push the code then put the PCB inside the case.
 - Connect the charger wiere to the first port and a C to C wire on the 2nd port and your phone. 
 
 **Note: Don't connect ESP to any power source while the 1st port is connected to the PC.**

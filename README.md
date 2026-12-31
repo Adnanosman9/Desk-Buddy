@@ -105,7 +105,8 @@ The firmware in this repo is made using Gemini. I don't have the physical part y
 | Capacitors | C5, C6 | 22µF | 0805 | 2 | [LCSC](https://www.lcsc.com/product-detail/C45783.html?) | $0.046 | $0.920 | This comes in minimum 20p package |
 | Capacitors | C8 | 1µF | 0805 | 1 | [LCSC](https://www.lcsc.com/product-detail/C28323.html?) | $0.017 | $0.170 | This comes in minimum 10p package |
 | Capacitors | C16 | 100µF Electrolytic | SMD | 1 | [LCSC](https://www.lcsc.com/product-detail/C970685.html?) | $0.037 | $0.730 | This comes in minimum 20p package |
-| **Total** | — | — | — | **55** | — | — | **$40.91** | — |
+| PCB | - | 77.5x68 mm | - | 1 | https://jlcpcb.com/ | 0.8 | 4+8.85 | This comes in minimum 5p orders and 8.85$ shipping charge to Dhaka (Bangladesh). It may vary by your location. |
+| **Total** | — | — | — | **55** | — | — | **$53.16** | — |
 
 ---
 

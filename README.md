@@ -77,7 +77,7 @@ The firmware in this repo is made using Gemini. I don't have the physical part y
 ## BOM
 
 | Category | Designator | Part / Value | Package / Type | Qty | Link | Est. Unit Price (USD) | Est. Line Total (USD) | NOTE |
-
+| :--- | :--- | :--- | :--- | :---: | :--- | :---: | :---: | :--- |
 | MCU | U4 | ESP32-S3-WROOM-1-N16R8 | SMD Module | 1 | [BDTronics](https://www.bdtronics.com/esp32-s3-wroom-1-n16r8-espressif-wifi-bluetooth-smd-chipset-original-chip.html) | $7.000 | $7.000 | Single module |
 | Power sensor | U2 | INA219AID | SOIC-8 | 1 | [LCSC](https://www.lcsc.com/product-detail/C138706.html) | $1.030 | $1.030 | Single Module |
 | 3V3 converter | U1 | AP2112K-3.3TRG1 | SOT-23-5 | 1 | [LCSC](https://www.lcsc.com/product-detail/C51118.html?) | $0.155 | $0.780 | This comes in minimum 5p package |

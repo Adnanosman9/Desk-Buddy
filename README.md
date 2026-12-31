@@ -67,6 +67,9 @@ The enclosure has 2 parts: the bottom case and the top cover.
 
 <img width="1527" height="956" alt="Screenshot 2026-12-31 131451" src="https://github.com/user-attachments/assets/f2dd6a5e-ace7-46aa-977c-f3862897857f" />
 
+## Firmware
+
+The firmware in this repo is made using Gemini. I don't have the physical part yet, so I could not write it myself or check it. So the firmware is unchecked. If you are making it, match and check the code first. 
 
 ## BOM
 
